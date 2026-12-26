@@ -1,0 +1,6 @@
+{
+  "name": "Rush Road – Survival Drive",
+  "description": "Endless 2D physics-based survival driving game with procedural terrain, vehicle damage, 8 upgradeable cars, and 6 distinct environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
